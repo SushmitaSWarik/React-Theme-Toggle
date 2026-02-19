@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.light {
+  background-color: #ffffff;
+  color: #222;
+}
+
+.dark {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+.container {
+margin-top: 100px;
+  text-align: center;
+  padding: 30px;
+  border: 2px solid green;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  color: white;
+  background-color: blue;
+  border: none;
+  border-radius: 10px;
+}
